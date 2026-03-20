@@ -1,0 +1,20 @@
+[
+  {
+    "claim_id": "TXT-001",
+    "claim_text": "Claim 1: ACME revenue increased by 15% in Q4.",
+    "classification": "unverified",
+    "confidence": 0.2,
+    "citations": [],
+    "rationale": "No evidence snippets were retrieved for this claim.",
+    "failure_mode": "insufficient_evidence"
+  },
+  {
+    "claim_id": "TXT-002",
+    "claim_text": "Claim 2: ACME acquired XYZ in 2022 for $5B.",
+    "classification": "unverified",
+    "confidence": 0.2,
+    "citations": [],
+    "rationale": "No evidence snippets were retrieved for this claim.",
+    "failure_mode": "insufficient_evidence"
+  }
+]

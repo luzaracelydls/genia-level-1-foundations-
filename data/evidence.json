@@ -1,0 +1,80 @@
+[
+  {
+    "claim_id": "C-001",
+    "sources": [
+      {
+        "title": "ACME Q4 2025 Earnings",
+        "publisher": "ACME Investor Relations",
+        "date": "2026-01-20",
+        "snippet": "ACME reported revenue growth of 12% year-over-year in Q4 2025.",
+        "url": "https://example.com/acme-q4-2025",
+        "stance": "support"
+      }
+    ]
+  },
+  {
+    "claim_id": "C-002",
+    "sources": [
+      {
+        "title": "ACME Q4 2025 Earnings",
+        "publisher": "ACME Investor Relations",
+        "date": "2026-01-20",
+        "snippet": "Operating margin for Q4 2025 was 21%.",
+        "url": "https://example.com/acme-q4-2025",
+        "stance": "contradict"
+      }
+    ]
+  },
+  {
+    "claim_id": "C-003",
+    "sources": [
+      {
+        "title": "ACME Leadership Update",
+        "publisher": "ACME Newsroom",
+        "date": "2025-06-12",
+        "snippet": "Jordan Lee continued as CEO through 2025.",
+        "url": "https://example.com/acme-ceo-update",
+        "stance": "support"
+      }
+    ]
+  },
+  {
+    "claim_id": "C-004",
+    "sources": [
+      {
+        "title": "ACME Workforce Report",
+        "publisher": "ACME People Ops",
+        "date": "2026-02-01",
+        "snippet": "Headcount increased from 8,400 in 2024 to 9,050 in 2025.",
+        "url": "https://example.com/acme-workforce",
+        "stance": "support"
+      }
+    ]
+  },
+  {
+    "claim_id": "C-005",
+    "sources": [
+      {
+        "title": "ACME Regional Expansion Plan",
+        "publisher": "Industry Blog",
+        "date": "2026-03-01",
+        "snippet": "ACME is evaluating LATAM expansion options.",
+        "url": "https://example.com/acme-latam",
+        "stance": "neutral"
+      }
+    ]
+  },
+  {
+    "claim_id": "C-006",
+    "sources": [
+      {
+        "title": "ACME Annual Report 2025",
+        "publisher": "ACME Investor Relations",
+        "date": "2026-03-10",
+        "snippet": "Annual recurring revenue was 2.5 million USD, not billions.",
+        "url": "https://example.com/acme-arr-2025",
+        "stance": "contradict"
+      }
+    ]
+  }
+]

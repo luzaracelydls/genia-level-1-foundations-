@@ -1,0 +1,74 @@
+[
+  {
+    "id": "C-001",
+    "text": "ACME reported 12% revenue growth in Q4 2025.",
+    "entities": {
+      "company": "ACME",
+      "metric": "revenue_growth",
+      "period": "Q4 2025",
+      "value": 12,
+      "unit": "%"
+    },
+    "expected_label": "verified"
+  },
+  {
+    "id": "C-002",
+    "text": "ACME operating margin was 30% in Q4 2025.",
+    "entities": {
+      "company": "ACME",
+      "metric": "operating_margin",
+      "period": "Q4 2025",
+      "value": 30,
+      "unit": "%"
+    },
+    "expected_label": "false"
+  },
+  {
+    "id": "C-003",
+    "text": "The CEO of ACME in 2025 was Jordan Lee.",
+    "entities": {
+      "company": "ACME",
+      "metric": "ceo",
+      "period": "2025",
+      "value": "Jordan Lee",
+      "unit": "name"
+    },
+    "expected_label": "verified"
+  },
+  {
+    "id": "C-004",
+    "text": "ACME headcount in 2025 was higher than in 2024.",
+    "entities": {
+      "company": "ACME",
+      "metric": "headcount",
+      "period": "2025_vs_2024",
+      "value": "higher",
+      "unit": "comparative"
+    },
+    "expected_label": "verified"
+  },
+  {
+    "id": "C-005",
+    "text": "ACME opened its first office in Brazil in 2026.",
+    "entities": {
+      "company": "ACME",
+      "metric": "office_opening",
+      "period": "2026",
+      "value": "Brazil",
+      "unit": "country"
+    },
+    "expected_label": "unverified"
+  },
+  {
+    "id": "C-006",
+    "text": "ACME annual recurring revenue reached 2.5 billion USD in 2025.",
+    "entities": {
+      "company": "ACME",
+      "metric": "arr",
+      "period": "2025",
+      "value": 2.5,
+      "unit": "BUSD"
+    },
+    "expected_label": "false"
+  }
+]

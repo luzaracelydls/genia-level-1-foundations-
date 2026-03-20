@@ -14,7 +14,7 @@ Use the table below to rate and provide constructive feedback. Your assessment s
 
 ---
 
-**Candidate Name:**  
+**Candidate Name: Luz De Leon**  
 **Date:**  
 **Interview Type (e.g., Capstone 1 – Fact Checker):**  
 **Resume Reviewed:** Yes / No  

@@ -1,0 +1,68 @@
+[
+  {
+    "claim_id": "C-001",
+    "claim_text": "ACME reported 12% revenue growth in Q4 2025.",
+    "classification": "verified",
+    "confidence": 0.7,
+    "citations": [
+      "ACME Q4 2025 Earnings (ACME Investor Relations, 2026-01-20)"
+    ],
+    "rationale": "Found 1 supporting snippet(s) and no contradictions.",
+    "failure_mode": null
+  },
+  {
+    "claim_id": "C-002",
+    "claim_text": "ACME operating margin was 30% in Q4 2025.",
+    "classification": "false",
+    "confidence": 0.7,
+    "citations": [
+      "ACME Q4 2025 Earnings (ACME Investor Relations, 2026-01-20)"
+    ],
+    "rationale": "Found 1 contradicting snippet(s) and no support.",
+    "failure_mode": null
+  },
+  {
+    "claim_id": "C-003",
+    "claim_text": "The CEO of ACME in 2025 was Jordan Lee.",
+    "classification": "verified",
+    "confidence": 0.7,
+    "citations": [
+      "ACME Leadership Update (ACME Newsroom, 2025-06-12)"
+    ],
+    "rationale": "Found 1 supporting snippet(s) and no contradictions.",
+    "failure_mode": null
+  },
+  {
+    "claim_id": "C-004",
+    "claim_text": "ACME headcount in 2025 was higher than in 2024.",
+    "classification": "verified",
+    "confidence": 0.7,
+    "citations": [
+      "ACME Workforce Report (ACME People Ops, 2026-02-01)"
+    ],
+    "rationale": "Found 1 supporting snippet(s) and no contradictions.",
+    "failure_mode": null
+  },
+  {
+    "claim_id": "C-005",
+    "claim_text": "ACME opened its first office in Brazil in 2026.",
+    "classification": "unverified",
+    "confidence": 0.45,
+    "citations": [
+      "ACME Regional Expansion Plan (Industry Blog, 2026-03-01)"
+    ],
+    "rationale": "Evidence is mixed or inconclusive (support=0, contradict=0, neutral=1).",
+    "failure_mode": "insufficient_evidence"
+  },
+  {
+    "claim_id": "C-006",
+    "claim_text": "ACME annual recurring revenue reached 2.5 billion USD in 2025.",
+    "classification": "false",
+    "confidence": 0.7,
+    "citations": [
+      "ACME Annual Report 2025 (ACME Investor Relations, 2026-03-10)"
+    ],
+    "rationale": "Found 1 contradicting snippet(s) and no support.",
+    "failure_mode": null
+  }
+]
